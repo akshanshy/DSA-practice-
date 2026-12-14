@@ -6,6 +6,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
+| [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/akshanshy/DSA-practice-/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshanshy/DSA-practice-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -42,6 +43,7 @@
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshanshy/DSA-practice-/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshanshy/DSA-practice-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -108,4 +110,16 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
