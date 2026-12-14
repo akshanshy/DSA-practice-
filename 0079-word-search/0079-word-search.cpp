@@ -14,7 +14,7 @@ public:
             wordsize[ch]++;
         }
         for(auto &[ch,cnt]:wordsize){
-            if(boardsize[ch]<wordsize[ch])return false;
+            if(boardsize[ch]<cnt)return false;
         }
         if (boardsize[word[0]]>boardsize[word.back()])
             reverse(word.begin(),word.end());
