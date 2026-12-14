@@ -6,6 +6,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/akshanshy/DSA-practice-/tree/master/0238-product-of-array-except-self) |
@@ -113,6 +114,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
@@ -122,4 +124,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
