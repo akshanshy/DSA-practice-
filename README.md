@@ -10,6 +10,7 @@
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/akshanshy/DSA-practice-/tree/master/0238-product-of-array-except-self) |
+| [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshanshy/DSA-practice-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/akshanshy/DSA-practice-/tree/master/0238-product-of-array-except-self) |
+| [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshanshy/DSA-practice-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/3364-minimum-positive-sum-subarray) |
@@ -52,6 +54,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/akshanshy/DSA-practice-/tree/master/3360-stone-removal-game) |
@@ -82,6 +85,7 @@
 ## Sorting
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Divide and Conquer
 |  |
@@ -128,4 +132,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
