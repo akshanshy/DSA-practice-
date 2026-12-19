@@ -40,12 +40,14 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshanshy/DSA-practice-/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshanshy/DSA-practice-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -70,6 +72,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshanshy/DSA-practice-/tree/master/3884-first-matching-character-from-both-ends) |
@@ -136,4 +139,8 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
