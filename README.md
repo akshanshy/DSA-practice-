@@ -8,6 +8,7 @@
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
+| [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/akshanshy/DSA-practice-/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
@@ -65,6 +66,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
@@ -146,4 +148,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
