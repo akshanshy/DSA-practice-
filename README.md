@@ -15,6 +15,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/akshanshy/DSA-practice-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshanshy/DSA-practice-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshanshy/DSA-practice-/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/3364-minimum-positive-sum-subarray) |
@@ -119,10 +120,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshanshy/DSA-practice-/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshanshy/DSA-practice-/tree/master/2104-sum-of-subarray-ranges) |
 ## Backtracking
 |  |
 | ------- |
