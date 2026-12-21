@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
@@ -98,6 +100,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Divide and Conquer
