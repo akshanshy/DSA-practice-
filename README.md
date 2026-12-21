@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akshanshy/DSA-practice-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akshanshy/DSA-practice-/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/akshanshy/DSA-practice-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
@@ -95,6 +97,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akshanshy/DSA-practice-/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Sorting
