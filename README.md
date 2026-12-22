@@ -60,6 +60,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshanshy/DSA-practice-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshanshy/DSA-practice-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshanshy/DSA-practice-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -74,6 +75,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -100,12 +102,14 @@
 | [0011-container-with-most-water](https://github.com/akshanshy/DSA-practice-/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -169,4 +173,8 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshanshy/DSA-practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
