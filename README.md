@@ -10,6 +10,7 @@
 | [0053-maximum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshanshy/DSA-practice-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/akshanshy/DSA-practice-/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/akshanshy/DSA-practice-/tree/master/0134-gas-station) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshanshy/DSA-practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -87,6 +88,7 @@
 | [0011-container-with-most-water](https://github.com/akshanshy/DSA-practice-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/akshanshy/DSA-practice-/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/akshanshy/DSA-practice-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshanshy/DSA-practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -107,6 +109,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/akshanshy/DSA-practice-/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/akshanshy/DSA-practice-/tree/master/0088-merge-sorted-array) |
 | [1094-car-pooling](https://github.com/akshanshy/DSA-practice-/tree/master/1094-car-pooling) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/akshanshy/DSA-practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
