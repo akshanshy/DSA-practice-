@@ -41,6 +41,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/akshanshy/DSA-practice-/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshanshy/DSA-practice-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/akshanshy/DSA-practice-/tree/master/3360-stone-removal-game) |
@@ -182,4 +183,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/akshanshy/DSA-practice-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
