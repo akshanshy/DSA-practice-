@@ -46,6 +46,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshanshy/DSA-practice-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/akshanshy/DSA-practice-/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akshanshy/DSA-practice-/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/akshanshy/DSA-practice-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshanshy/DSA-practice-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/akshanshy/DSA-practice-/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -73,6 +75,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/akshanshy/DSA-practice-/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/akshanshy/DSA-practice-/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
