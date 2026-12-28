@@ -29,6 +29,7 @@
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/akshanshy/DSA-practice-/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshanshy/DSA-practice-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akshanshy/DSA-practice-/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -63,6 +64,7 @@
 | [0079-word-search](https://github.com/akshanshy/DSA-practice-/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/akshanshy/DSA-practice-/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshanshy/DSA-practice-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshanshy/DSA-practice-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshanshy/DSA-practice-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -84,6 +86,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/akshanshy/DSA-practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [0424-longest-repeating-character-replacement](https://github.com/akshanshy/DSA-practice-/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
@@ -101,6 +104,7 @@
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshanshy/DSA-practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshanshy/DSA-practice-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akshanshy/DSA-practice-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
