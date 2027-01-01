@@ -194,6 +194,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshanshy/DSA-practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/akshanshy/DSA-practice-/tree/master/0278-first-bad-version) |
 ## Counting
 |  |
 | ------- |
@@ -207,4 +208,8 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/akshanshy/DSA-practice-/tree/master/0175-combine-two-tables) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akshanshy/DSA-practice-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
