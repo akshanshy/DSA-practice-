@@ -68,6 +68,7 @@
 | [0125-valid-palindrome](https://github.com/akshanshy/DSA-practice-/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/akshanshy/DSA-practice-/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshanshy/DSA-practice-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshanshy/DSA-practice-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -91,6 +92,7 @@
 | [0141-linked-list-cycle](https://github.com/akshanshy/DSA-practice-/tree/master/0141-linked-list-cycle) |
 | [0424-longest-repeating-character-replacement](https://github.com/akshanshy/DSA-practice-/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/akshanshy/DSA-practice-/tree/master/0567-permutation-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akshanshy/DSA-practice-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/akshanshy/DSA-practice-/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshanshy/DSA-practice-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
